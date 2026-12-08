@@ -11,5 +11,4 @@ print("Exactly 24 genomes:", (counts == 24).sum())
 
 pos24 = counts[counts == 24].index
 subset = df[df["position"].isin(pos24)]
-print("PP554504.1 carries:", (subset["genome"] == "PP554504.1").sum(), "of", len(pos24))
-print("Other genomes carry (lowest):", subset["genome"].value_counts().min())
+print("Lowest among the other genomes:", subset[subset["genome"] != "PP554504.1"]["genome"].value_counts().min())
