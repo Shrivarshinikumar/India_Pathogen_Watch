@@ -18,3 +18,9 @@ FastTree -nt -gtr -quiet results/nipah_clean_aligned.fasta > results/nipah_tree.
 
 echo "Step 6: drawing the tree"
 python scripts/plot_tree.py
+
+echo "Step 7: listing mutations against FJ513078.1"
+python scripts/mutations.py
+
+echo "Step 8: summarising shared mutations"
+python scripts/mutation_summary.py
