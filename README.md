@@ -29,3 +29,11 @@ sudo apt install mafft fasttree
 - The alignment of the 26 genomes is 18,255 positions long
 - 1,261 positions (about 6.9%) have at least two different bases
 - Gaps and uncertain bases were ignored in this count
+
+### Lineage split
+- Mutations were counted against the reference genome FJ513078.1
+- 112 positions separate the FJ513078.1 / PP554504.1 group from the other 24 genomes
+- Every other genome carries at least 109 of these 112 positions
+
+### Phylogenetic tree
+![Phylogenetic tree of Indian Nipah genomes](results/nipah_tree.png)
