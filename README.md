@@ -37,3 +37,15 @@ sudo apt install mafft fasttree
 
 ### Phylogenetic tree
 ![Phylogenetic tree of Indian Nipah genomes](results/nipah_tree.png)
+
+## BLAST check
+- PX311054.1 was searched with BLAST (megablast, nr/nt)
+- The closest other hits were Nipah virus complete genomes at about 98.4% identity with E-value 0.0, so it is confirmed as Nipah virus
+- One of those hits (MK673592.1) is from Bangladesh, and it was not in my 26 genomes
+
+## Limitations
+- The search uses the country name in the NCBI record, so close relatives sequenced elsewhere (for example in Bangladesh) are missed
+- The two low-quality genomes were chosen by hand, not by a rule
+- The 26 genomes still contain uncertain bases (11,726 in total), which the tree software ignores
+- Mutation positions are alignment columns, not positions in the original genome
+- The tree is unrooted, so it shows who groups with whom, not which lineage is older
