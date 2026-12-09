@@ -49,3 +49,8 @@ sudo apt install mafft fasttree
 - The 26 genomes still contain uncertain bases (11,726 in total), which the tree software ignores
 - Mutation positions are alignment columns, not positions in the original genome
 - The tree is unrooted, so it shows who groups with whom, not which lineage is older
+
+## Weekly auto-run
+- A cron job runs run_all.sh every Monday at 9:00 am IST (03:30 UTC) and writes the output to results/weekly_log.txt
+- It only runs while the machine is switched on
+- Each run overwrites the files in data/ and results/, so the numbers above are from the run of 9 December 2026
